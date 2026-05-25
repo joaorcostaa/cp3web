@@ -31,3 +31,92 @@ const motos = [
     }
 
 ]
+
+const divProdutos =
+document.getElementById("produtos")
+
+const listaCarrinho =
+document.getElementById("listaCarrinho")
+
+const total =
+document.getElementById("total")
+
+let carrinho = []
+
+
+if(divProdutos){
+
+    motos.forEach((moto, indice) => {
+
+        divProdutos.innerHTML += `
+
+            <div class="card">
+
+                <img src="${moto.imagem}">
+
+                <h2>${moto.nome}</h2>
+
+                <p>R$ ${moto.preco}</p>
+
+                <button onclick="comprar(${indice})">
+                    Comprar
+                </button>
+
+            </div>
+
+        `
+    })
+
+}
+
+
+function comprar(indice){
+
+    carrinho.push(motos[indice])
+
+    atualizarCarrinho()
+
+}
+
+
+function atualizarCarrinho(){
+
+    listaCarrinho.innerHTML = ""
+
+    carrinho.forEach((item) => {
+
+        listaCarrinho.innerHTML += `
+
+            <li>
+                ${item.nome} - R$ ${item.preco}
+            </li>
+
+        `
+
+    })
+
+    const totalCompra = carrinho.reduce((acumulador, item) => {
+
+        return acumulador + item.preco
+
+    }, 0)
+
+    total.innerHTML = "R$ " + totalCompra
+
+}
+
+
+function aplicarDesconto(){
+
+    const totalCompra = carrinho.reduce((acumulador, item) => {
+
+        return acumulador + item.preco
+
+    }, 0)
+
+    const desconto = totalCompra * 0.9
+
+    total.innerHTML =
+    "R$ " + desconto
+
+}
