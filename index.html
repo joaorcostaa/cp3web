@@ -1,35 +1,102 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+ <!DOCTYPE html>
+ <html lang="pt-br">
+ 
+ <head>
+ 
+     <meta charset="UTF-8">
+ 
+     <meta name="viewport"
+     content="width=device-width, initial-scale=1.0">
+ 
+     <title>Loja de Motos Elétricas</title>
+ 
+     <link rel="stylesheet"
+     href="estilo.css">
+ 
+ </head>
+ 
+ <body>
+ 
+ 
+     <header>
+ 
+         <h1> J-MOTORS</h1>
+ 
+         <nav>
+ 
+             <a href="index.html">Home</a>
+ 
+             <a href="pages/loja.html">Loja</a>
+ 
+             <a href="pages/sobre.html">Sobre</a>
+ 
+         </nav>
+ 
+     </header>
 
-<head>
+     <section class="hero">
 
-    <meta charset="UTF-8">
+        <div class="hero-text">
 
-    <meta name="viewport"
-    content="width=device-width, initial-scale=1.0">
+            <h2>
+                O FUTURO DAS MOTOS ELÉTRICAS
+            </h2>
 
-    <title>Loja de Motos Elétricas</title>
+            <p>
+                Tecnologia, velocidade e sustentabilidade
+                em um só lugar.
+            </p>
 
-    <link rel="stylesheet"
-    href="src/css/estilo.css">
+            <button>
+                Ver Produtos
+            </button>
 
-</head>
+        </div>
 
-<body>
+    </section>
+
+    <main>
+
+        <h2 class="titulo">
+            NOSSAS MOTOS
+        </h2>
+
+        <div id="produtos"></div>
 
 
-    <header>
+        <div id="carrinho">
 
-        <h1> J-MOTORS</h1>
+            <h2>
+                 Carrinho
+            </h2>
 
-        <nav>
+            <ul id="listaCarrinho"></ul>
 
-            <a href="index.html">Home</a>
+            <h2>
+                Total:
+                <span id="total">
+                    R$ 0
+                </span>
+            </h2>
 
-            <a href="pages/loja.html">Loja</a>
+            <button onclick="aplicarDesconto()">
+                Aplicar 10% de desconto
+            </button>
 
-            <a href="pages/sobre.html">Sobre</a>
+        </div>
 
-        </nav>
+    </main>
 
-    </header>
+    <footer>
+
+        <p>
+            © 2026 J-MOTORS | Todos os direitos reservados
+        </p>
+
+    </footer>
+
+    <script src="src/js/script.js"></script>
+
+</body>
+
+</html>
